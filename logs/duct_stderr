@@ -1,0 +1,89 @@
+[INFO] Making sure inputs are available (this may take some time) 
+[INFO] == Command start (output follows) ===== 
+INFO:    squashfuse not found, will not be able to mount SIF or other squashfs files
+INFO:    fuse2fs not found, will not be able to mount EXT3 filesystems
+INFO:    gocryptfs not found, will not be able to use gocryptfs
+INFO:    Converting SIF file to temporary sandbox...
+2026-12-13 05:50:43,614 [    INFO] Validating 60 files
+2026-12-13 05:50:43,797 [ WARNING] No BIDS reference root provided.
+2026-12-13 05:50:43,797 [    INFO] No schema path specified, defaulting to the bundled schema, `/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/bidsschematools/data/schema.json`.
+2026-12-13 05:50:43,833 [    INFO] SUCCESS: All files are BIDS valid and no BIDS-required files are missing.
+2026-12-13 05:50:43,833 [    INFO] No schema path specified, defaulting to the bundled schema, `/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/bidsschematools/data/schema.json`.
+2026-12-13 05:50:44,560 [    INFO] [1/60] participants.tsv: 1 issue
+2026-12-13 05:50:44,605 [    INFO] [2/60] README: OK
+2026-12-13 05:50:44,649 [    INFO] [3/60] dataset_description.json: 255 issues
+2026-12-13 05:50:44,693 [    INFO] [4/60] samples.json: 1 issue
+2026-12-13 05:50:44,736 [    INFO] [5/60] participants.json: 1 issue
+2026-12-13 05:50:44,777 [    INFO] [6/60] CHANGES: OK
+2026-12-13 05:50:44,819 [    INFO] [7/60] samples.tsv: OK
+2026-12-13 05:50:44,866 [    INFO] [8/60] sub-22G1328/micr/sub-22G1328_sample-22G1328_BF.json: 1 issue
+2026-12-13 05:50:44,909 [    INFO] [9/60] sub-22G1328/micr/sub-22G1328_sample-22G1328_BF.tif: 16 issues
+2026-12-13 05:50:44,956 [    INFO] [10/60] sub-22G1311/micr/sub-22G1311_sample-22G1311_BF.tif: 16 issues
+2026-12-13 05:50:45,002 [    INFO] [11/60] sub-22G1311/micr/sub-22G1311_sample-22G1311_BF.json: 1 issue
+2026-12-13 05:50:45,048 [    INFO] [12/60] sub-21G2022/micr/sub-21G2022_sample-21G2022_BF.tif: 16 issues
+2026-12-13 05:50:45,099 [    INFO] [13/60] sub-21G2022/micr/sub-21G2022_sample-21G2022_BF.json: 1 issue
+2026-12-13 05:50:45,145 [    INFO] [14/60] sub-22G131440x1/micr/sub-22G131440x1_sample-22G1314_BF.tif: 16 issues
+2026-12-13 05:50:45,196 [    INFO] [15/60] sub-22G131440x1/micr/sub-22G131440x1_sample-22G1314_BF.json: 1 issue
+2026-12-13 05:50:45,244 [    INFO] [16/60] sub-22G1329/micr/sub-22G1329_sample-22G1329_BF.json: 1 issue
+2026-12-13 05:50:45,288 [    INFO] [17/60] sub-22G1329/micr/sub-22G1329_sample-22G1329_BF.tif: 16 issues
+2026-12-13 05:50:45,332 [    INFO] [18/60] sub-22G13240x5/micr/sub-22G13240x5_sample-22G132_BF.json: 1 issue
+2026-12-13 05:50:45,379 [    INFO] [19/60] sub-22G13240x5/micr/sub-22G13240x5_sample-22G132_BF.tif: 16 issues
+2026-12-13 05:50:45,429 [    INFO] [20/60] sub-22G1319/micr/sub-22G1319_sample-22G1319_BF.tif: 16 issues
+2026-12-13 05:50:45,470 [    INFO] [21/60] sub-22G1319/micr/sub-22G1319_sample-22G1319_BF.json: 1 issue
+2026-12-13 05:50:45,519 [    INFO] [22/60] derivatives/labels/dataset_description.json: OK
+2026-12-13 05:50:45,564 [    INFO] [23/60] sub-22G1320/micr/sub-22G1320_sample-22G1320_BF.tif: 16 issues
+2026-12-13 05:50:45,607 [    INFO] [24/60] sub-22G1320/micr/sub-22G1320_sample-22G1320_BF.json: 1 issue
+2026-12-13 05:50:45,658 [    INFO] [25/60] sub-21G207/micr/sub-21G207_sample-21G207_BF.tif: 16 issues
+2026-12-13 05:50:45,706 [    INFO] [26/60] sub-21G207/micr/sub-21G207_sample-21G207_BF.json: 1 issue
+2026-12-13 05:50:45,760 [    INFO] [27/60] sub-21G204/micr/sub-21G204_sample-21G204_BF.tif: 16 issues
+2026-12-13 05:50:45,818 [    INFO] [28/60] sub-21G204/micr/sub-21G204_sample-21G204_BF.json: 1 issue
+2026-12-13 05:50:45,877 [    INFO] [29/60] sub-21G2031/micr/sub-21G2031_sample-21G2031_BF.json: 1 issue
+2026-12-13 05:50:45,936 [    INFO] [30/60] sub-21G2031/micr/sub-21G2031_sample-21G2031_BF.tif: 16 issues
+2026-12-13 05:50:45,984 [    INFO] [31/60] sub-22G132040x3/micr/sub-22G132040x3_sample-22G1320_BF.tif: 16 issues
+2026-12-13 05:50:46,028 [    INFO] [32/60] sub-22G132040x3/micr/sub-22G132040x3_sample-22G1320_BF.json: 1 issue
+2026-12-13 05:50:46,076 [    INFO] [33/60] sub-22G132340x1/micr/sub-22G132340x1_sample-22G1323_BF.tif: 16 issues
+2026-12-13 05:50:46,119 [    INFO] [34/60] sub-22G132340x1/micr/sub-22G132340x1_sample-22G1323_BF.json: 1 issue
+2026-12-13 05:50:46,164 [    INFO] [35/60] sub-22G1315/micr/sub-22G1315_sample-22G1315_BF.json: 1 issue
+2026-12-13 05:50:46,209 [    INFO] [36/60] sub-22G1315/micr/sub-22G1315_sample-22G1315_BF.tif: 16 issues
+2026-12-13 05:50:46,254 [    INFO] [37/60] derivatives/labels/sub-21G2022/micr/sub-21G2022_sample-21G2022_BF_seg-myelin-manual.png: OK
+2026-12-13 05:50:46,296 [    INFO] [38/60] derivatives/labels/sub-21G2022/micr/sub-21G2022_sample-21G2022_BF_seg-axonmyelin-manual.png: OK
+2026-12-13 05:50:46,343 [    INFO] [39/60] derivatives/labels/sub-21G2022/micr/sub-21G2022_sample-21G2022_BF_seg-axon-manual.png: OK
+2026-12-13 05:50:46,389 [    INFO] [40/60] derivatives/labels/sub-22G131440x1/micr/sub-22G131440x1_sample-22G1314_BF_seg-myelin-manual.png: OK
+2026-12-13 05:50:46,437 [    INFO] [41/60] derivatives/labels/sub-22G131440x1/micr/sub-22G131440x1_sample-22G1314_BF_seg-axon-manual.png: OK
+2026-12-13 05:50:46,478 [    INFO] [42/60] derivatives/labels/sub-22G131440x1/micr/sub-22G131440x1_sample-22G1314_BF_seg-axonmyelin-manual.png: OK
+2026-12-13 05:50:46,524 [    INFO] [43/60] derivatives/labels/sub-22G13240x5/micr/sub-22G13240x5_sample-22G132_BF_seg-axonmyelin-manual.png: OK
+2026-12-13 05:50:46,567 [    INFO] [44/60] derivatives/labels/sub-22G13240x5/micr/sub-22G13240x5_sample-22G132_BF_seg-axon-manual.png: OK
+2026-12-13 05:50:46,610 [    INFO] [45/60] derivatives/labels/sub-22G13240x5/micr/sub-22G13240x5_sample-22G132_BF_seg-myelin-manual.png: OK
+2026-12-13 05:50:46,657 [    INFO] [46/60] derivatives/labels/sub-21G207/micr/sub-21G207_sample-21G207_BF_seg-axonmyelin-manual.png: OK
+2026-12-13 05:50:46,709 [    INFO] [47/60] derivatives/labels/sub-21G207/micr/sub-21G207_sample-21G207_BF_seg-myelin-manual.png: OK
+2026-12-13 05:50:46,755 [    INFO] [48/60] derivatives/labels/sub-21G207/micr/sub-21G207_sample-21G207_BF_seg-axon-manual.png: OK
+2026-12-13 05:50:46,801 [    INFO] [49/60] derivatives/labels/sub-21G2031/micr/sub-21G2031_sample-21G2031_BF_seg-axon-manual.png: OK
+2026-12-13 05:50:46,846 [    INFO] [50/60] derivatives/labels/sub-21G2031/micr/sub-21G2031_sample-21G2031_BF_seg-myelin-manual.png: OK
+2026-12-13 05:50:46,891 [    INFO] [51/60] derivatives/labels/sub-21G2031/micr/sub-21G2031_sample-21G2031_BF_seg-axonmyelin-manual.png: OK
+2026-12-13 05:50:46,937 [    INFO] [52/60] derivatives/labels/sub-22G132040x3/micr/sub-22G132040x3_sample-22G1320_BF_seg-axonmyelin-manual.png: OK
+2026-12-13 05:50:46,981 [    INFO] [53/60] derivatives/labels/sub-22G132040x3/micr/sub-22G132040x3_sample-22G1320_BF_seg-axon-manual.png: OK
+2026-12-13 05:50:47,027 [    INFO] [54/60] derivatives/labels/sub-22G132040x3/micr/sub-22G132040x3_sample-22G1320_BF_seg-myelin-manual.png: OK
+2026-12-13 05:50:47,075 [    INFO] [55/60] derivatives/labels/sub-22G132340x1/micr/sub-22G132340x1_sample-22G1323_BF_seg-axon-manual.png: OK
+2026-12-13 05:50:47,121 [    INFO] [56/60] derivatives/labels/sub-22G132340x1/micr/sub-22G132340x1_sample-22G1323_BF_seg-axonmyelin-manual.png: OK
+2026-12-13 05:50:47,166 [    INFO] [57/60] derivatives/labels/sub-22G132340x1/micr/sub-22G132340x1_sample-22G1323_BF_seg-myelin-manual.png: OK
+2026-12-13 05:50:47,213 [    INFO] [58/60] derivatives/labels/sub-22G1315/micr/sub-22G1315_sample-22G1315_BF_seg-axonmyelin-manual.png: OK
+2026-12-13 05:50:47,256 [    INFO] [59/60] derivatives/labels/sub-22G1315/micr/sub-22G1315_sample-22G1315_BF_seg-axon-manual.png: OK
+2026-12-13 05:50:47,301 [    INFO] [60/60] derivatives/labels/sub-22G1315/micr/sub-22G1315_sample-22G1315_BF_seg-myelin-manual.png: OK
+2026-12-13 05:50:47,305 [    INFO] Validation output written to ./intermediate/validation.jsonl
+
+--- Validation Summary ---
+Total issues: 315
+By severity:
+  ERROR: 50
+  HINT: 205
+  INFO: 60
+By validator:
+  bids-validator-deno: 254
+  dandi: 61
+By standard:
+  BIDS: 254
+  DANDI-LAYOUT: 61
+2026-12-13 05:50:47,306 [    INFO] Logs saved in /home/runner/.local/state/dandi-cli/log/2026.12.13-05.50.41Z-4083.log
+2026-12-13 05:50:47,877 [    INFO] Logs saved in /home/runner/.local/state/dandi-cli/log/2026.12.13-05.50.47Z-6858.log
+INFO:    Cleaning up image...
+[INFO] == Command exit (modification check follows) ===== 

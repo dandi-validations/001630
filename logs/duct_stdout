@@ -1,0 +1,99 @@
+=== dandi-validation image ===
+{
+  "validator_versions": {
+    "dandi": "0.82.0+28.gbec91fa4",
+    "dandischema": "0.14.0",
+    "nwbinspector": "0.7.2",
+    "pynwb": "4.2.0",
+    "hdmf": "6.2.0",
+    "bids-validator-deno": "3.1.1"
+  },
+  "tool_versions": {
+    "datalad": "1.8.0",
+    "datalad-container": "1.2.6",
+    "datalad-fuse": "0.7.0+14.ge480cd8",
+    "remfile": "0.1.15",
+    "con-duct": "0.23.0",
+    "bidsschematools": "1.2.7"
+  },
+  "git": "git version 2.56.0",
+  "git_annex": "10.20260717-g0c917920c80ab1e8cc3d8f5886537708949e1659"
+}
+=== Minting the DataLad dataset of Dandiset 001630 from its S3 manifest ===
+fromkey(ok): /home/runner/work/001630/001630/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001630/derivatives/labels/dataset_description.json (file) [registered URL]
+fromkey(ok): /home/runner/work/001630/001630/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001630/derivatives/labels/sub-21G2022/micr/sub-21G2022_sample-21G2022_BF_seg-axon-manual.png (file) [registered URL]
+fromkey(ok): /home/runner/work/001630/001630/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001630/derivatives/labels/sub-21G2022/micr/sub-21G2022_sample-21G2022_BF_seg-axonmyelin-manual.png (file) [registered URL]
+fromkey(ok): /home/runner/work/001630/001630/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001630/CHANGES (file) [registered URL]
+fromkey(ok): /home/runner/work/001630/001630/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001630/README (file) [registered URL]
+fromkey(ok): /home/runner/work/001630/001630/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001630/derivatives/labels/sub-21G2022/micr/sub-21G2022_sample-21G2022_BF_seg-myelin-manual.png (file) [registered URL]
+fromkey(ok): /home/runner/work/001630/001630/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001630/derivatives/labels/sub-21G207/micr/sub-21G207_sample-21G207_BF_seg-axon-manual.png (file) [registered URL]
+fromkey(ok): /home/runner/work/001630/001630/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001630/derivatives/labels/sub-21G2031/micr/sub-21G2031_sample-21G2031_BF_seg-axon-manual.png (file) [registered URL]
+fromkey(ok): /home/runner/work/001630/001630/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001630/derivatives/labels/sub-21G2031/micr/sub-21G2031_sample-21G2031_BF_seg-myelin-manual.png (file) [registered URL]
+fromkey(ok): /home/runner/work/001630/001630/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001630/derivatives/labels/sub-21G2031/micr/sub-21G2031_sample-21G2031_BF_seg-axonmyelin-manual.png (file) [registered URL]
+fromkey(ok): /home/runner/work/001630/001630/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001630/derivatives/labels/sub-21G207/micr/sub-21G207_sample-21G207_BF_seg-axonmyelin-manual.png (file) [registered URL]
+fromkey(ok): /home/runner/work/001630/001630/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001630/derivatives/labels/sub-21G207/micr/sub-21G207_sample-21G207_BF_seg-myelin-manual.png (file) [registered URL]
+fromkey(ok): /home/runner/work/001630/001630/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001630/derivatives/labels/sub-22G131440x1/micr/sub-22G131440x1_sample-22G1314_BF_seg-axon-manual.png (file) [registered URL]
+fromkey(ok): /home/runner/work/001630/001630/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001630/derivatives/labels/sub-22G131440x1/micr/sub-22G131440x1_sample-22G1314_BF_seg-axonmyelin-manual.png (file) [registered URL]
+fromkey(ok): /home/runner/work/001630/001630/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001630/derivatives/labels/sub-22G131440x1/micr/sub-22G131440x1_sample-22G1314_BF_seg-myelin-manual.png (file) [registered URL]
+fromkey(ok): /home/runner/work/001630/001630/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001630/derivatives/labels/sub-22G1315/micr/sub-22G1315_sample-22G1315_BF_seg-axon-manual.png (file) [registered URL]
+fromkey(ok): /home/runner/work/001630/001630/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001630/derivatives/labels/sub-22G1315/micr/sub-22G1315_sample-22G1315_BF_seg-axonmyelin-manual.png (file) [registered URL]
+fromkey(ok): /home/runner/work/001630/001630/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001630/derivatives/labels/sub-22G132040x3/micr/sub-22G132040x3_sample-22G1320_BF_seg-axon-manual.png (file) [registered URL]
+fromkey(ok): /home/runner/work/001630/001630/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001630/derivatives/labels/sub-22G132040x3/micr/sub-22G132040x3_sample-22G1320_BF_seg-axonmyelin-manual.png (file) [registered URL]
+fromkey(ok): /home/runner/work/001630/001630/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001630/derivatives/labels/sub-22G1315/micr/sub-22G1315_sample-22G1315_BF_seg-myelin-manual.png (file) [registered URL]
+fromkey(ok): /home/runner/work/001630/001630/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001630/derivatives/labels/sub-22G132040x3/micr/sub-22G132040x3_sample-22G1320_BF_seg-myelin-manual.png (file) [registered URL]
+fromkey(ok): /home/runner/work/001630/001630/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001630/derivatives/labels/sub-22G132340x1/micr/sub-22G132340x1_sample-22G1323_BF_seg-axon-manual.png (file) [registered URL]
+fromkey(ok): /home/runner/work/001630/001630/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001630/derivatives/labels/sub-22G132340x1/micr/sub-22G132340x1_sample-22G1323_BF_seg-myelin-manual.png (file) [registered URL]
+fromkey(ok): /home/runner/work/001630/001630/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001630/derivatives/labels/sub-22G132340x1/micr/sub-22G132340x1_sample-22G1323_BF_seg-axonmyelin-manual.png (file) [registered URL]
+fromkey(ok): /home/runner/work/001630/001630/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001630/derivatives/labels/sub-22G13240x5/micr/sub-22G13240x5_sample-22G132_BF_seg-axon-manual.png (file) [registered URL]
+fromkey(ok): /home/runner/work/001630/001630/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001630/derivatives/labels/sub-22G13240x5/micr/sub-22G13240x5_sample-22G132_BF_seg-axonmyelin-manual.png (file) [registered URL]
+fromkey(ok): /home/runner/work/001630/001630/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001630/participants.json (file) [registered URL]
+fromkey(ok): /home/runner/work/001630/001630/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001630/derivatives/labels/sub-22G13240x5/micr/sub-22G13240x5_sample-22G132_BF_seg-myelin-manual.png (file) [registered URL]
+fromkey(ok): /home/runner/work/001630/001630/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001630/samples.tsv (file) [registered URL]
+fromkey(ok): /home/runner/work/001630/001630/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001630/samples.json (file) [registered URL]
+fromkey(ok): /home/runner/work/001630/001630/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001630/participants.tsv (file) [registered URL]
+fromkey(ok): /home/runner/work/001630/001630/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001630/sub-21G2022/micr/sub-21G2022_sample-21G2022_BF.json (file) [registered URL]
+fromkey(ok): /home/runner/work/001630/001630/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001630/sub-21G2031/micr/sub-21G2031_sample-21G2031_BF.json (file) [registered URL]
+fromkey(ok): /home/runner/work/001630/001630/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001630/sub-21G204/micr/sub-21G204_sample-21G204_BF.json (file) [registered URL]
+fromkey(ok): /home/runner/work/001630/001630/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001630/sub-21G2022/micr/sub-21G2022_sample-21G2022_BF.tif (file) [registered URL]
+fromkey(ok): /home/runner/work/001630/001630/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001630/sub-21G207/micr/sub-21G207_sample-21G207_BF.json (file) [registered URL]
+fromkey(ok): /home/runner/work/001630/001630/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001630/sub-22G1311/micr/sub-22G1311_sample-22G1311_BF.json (file) [registered URL]
+fromkey(ok): /home/runner/work/001630/001630/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001630/sub-21G2031/micr/sub-21G2031_sample-21G2031_BF.tif (file) [registered URL]
+fromkey(ok): /home/runner/work/001630/001630/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001630/sub-22G131440x1/micr/sub-22G131440x1_sample-22G1314_BF.json (file) [registered URL]
+fromkey(ok): /home/runner/work/001630/001630/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001630/sub-21G204/micr/sub-21G204_sample-21G204_BF.tif (file) [registered URL]
+fromkey(ok): /home/runner/work/001630/001630/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001630/sub-22G1315/micr/sub-22G1315_sample-22G1315_BF.json (file) [registered URL]
+fromkey(ok): /home/runner/work/001630/001630/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001630/sub-21G207/micr/sub-21G207_sample-21G207_BF.tif (file) [registered URL]
+fromkey(ok): /home/runner/work/001630/001630/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001630/sub-22G1319/micr/sub-22G1319_sample-22G1319_BF.json (file) [registered URL]
+fromkey(ok): /home/runner/work/001630/001630/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001630/sub-22G1311/micr/sub-22G1311_sample-22G1311_BF.tif (file) [registered URL]
+fromkey(ok): /home/runner/work/001630/001630/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001630/sub-22G131440x1/micr/sub-22G131440x1_sample-22G1314_BF.tif (file) [registered URL]
+fromkey(ok): /home/runner/work/001630/001630/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001630/sub-22G1320/micr/sub-22G1320_sample-22G1320_BF.json (file) [registered URL]
+fromkey(ok): /home/runner/work/001630/001630/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001630/sub-22G132040x3/micr/sub-22G132040x3_sample-22G1320_BF.json (file) [registered URL]
+fromkey(ok): /home/runner/work/001630/001630/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001630/sub-22G1319/micr/sub-22G1319_sample-22G1319_BF.tif (file) [registered URL]
+fromkey(ok): /home/runner/work/001630/001630/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001630/sub-22G132340x1/micr/sub-22G132340x1_sample-22G1323_BF.json (file) [registered URL]
+fromkey(ok): /home/runner/work/001630/001630/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001630/sub-22G13240x5/micr/sub-22G13240x5_sample-22G132_BF.json (file) [registered URL]
+fromkey(ok): /home/runner/work/001630/001630/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001630/sub-22G1315/micr/sub-22G1315_sample-22G1315_BF.tif (file) [registered URL]
+fromkey(ok): /home/runner/work/001630/001630/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001630/sub-22G1320/micr/sub-22G1320_sample-22G1320_BF.tif (file) [registered URL]
+fromkey(ok): /home/runner/work/001630/001630/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001630/sub-22G132040x3/micr/sub-22G132040x3_sample-22G1320_BF.tif (file) [registered URL]
+fromkey(ok): /home/runner/work/001630/001630/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001630/sub-22G1328/micr/sub-22G1328_sample-22G1328_BF.json (file) [registered URL]
+fromkey(ok): /home/runner/work/001630/001630/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001630/sub-22G132340x1/micr/sub-22G132340x1_sample-22G1323_BF.tif (file) [registered URL]
+fromkey(ok): /home/runner/work/001630/001630/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001630/sub-22G1329/micr/sub-22G1329_sample-22G1329_BF.json (file) [registered URL]
+fromkey(ok): /home/runner/work/001630/001630/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001630/sub-22G13240x5/micr/sub-22G13240x5_sample-22G132_BF.tif (file) [registered URL]
+fromkey(ok): /home/runner/work/001630/001630/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001630/sub-22G1328/micr/sub-22G1328_sample-22G1328_BF.tif (file) [registered URL]
+fromkey(ok): /home/runner/work/001630/001630/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001630/sub-22G1329/micr/sub-22G1329_sample-22G1329_BF.tif (file) [registered URL]
+fromkey(ok): /home/runner/work/001630/001630/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001630/dataset_description.json (file) [registered URL]
+action summary:
+  fromkey (ok: 60)
+Registered 60 of 60 files with their S3 URLs (none downloaded).
+=== Validating Dandiset 001630 (--missing-file-content=stream, -J 8) ===
+dandi validate exited with 1
+=== Summarizing results ===
+=== Writing results ===
+run(ok): /home/runner/work/001630/001630/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0 (dataset) [apptainer exec --cleanenv code/envs/dand...]
+add(ok): derivatives/validation.jsonl (file)
+add(ok): derivatives/validation_summary.txt (file)
+add(ok): sourcedata/001630/dandiset.yaml (file)
+save(ok): . (dataset)
+action summary:
+  add (ok: 3)
+  get (notneeded: 5)
+  run (ok: 1)
+  save (ok: 1)
